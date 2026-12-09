@@ -1,18 +1,1 @@
-{
-  "name": "BASI TIED Ski Coach",
-  "short_name": "TIED Coach",
-  "description": "Personal ski teaching TIED reference",
-  "start_url": "./index.html",
-  "scope": "./",
-  "display": "standalone",
-  "background_color": "#f8fbfd",
-  "theme_color": "#103858",
-  "icons": [
-    {
-      "src": "icon.svg",
-      "sizes": "any",
-      "type": "image/svg+xml",
-      "purpose": "any"
-    }
-  ]
-}
+{"name": "BASI TIED Ski Coach", "short_name": "TIED Coach", "start_url": "./index.html", "scope": "./", "display": "standalone", "background_color": "#f8fbfd", "theme_color": "#123c56", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml"}]}
