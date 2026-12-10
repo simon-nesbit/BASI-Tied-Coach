@@ -1,0 +1,345 @@
+{
+  "version": 1,
+  "techniques": [
+    {
+      "techniqueId": "base-1",
+      "techniqueTitle": "Centred / fore-aft balance",
+      "exercises": [
+        {
+          "title": "Pressure-map turns",
+          "instruction": "Practise pressure-map turns on appropriate terrain; observe the effect on skiing.",
+          "easier": "Use gentler terrain and smaller movements.",
+          "harder": "Link more turns or increase the challenge progressively.",
+          "level": "Beginner"
+        },
+        {
+          "title": "Ankle mobility traverse",
+          "instruction": "Practise ankle mobility traverse on appropriate terrain; observe the effect on skiing.",
+          "easier": "Use gentler terrain and smaller movements.",
+          "harder": "Link more turns or increase the challenge progressively.",
+          "level": "Intermediate"
+        },
+        {
+          "title": "Find the middle",
+          "instruction": "Practise find the middle on appropriate terrain; observe the effect on skiing.",
+          "easier": "Use gentler terrain and smaller movements.",
+          "harder": "Link more turns or increase the challenge progressively.",
+          "level": "Intermediate"
+        },
+        {
+          "title": "Terrain-following legs",
+          "instruction": "Practise terrain-following legs on appropriate terrain; observe the effect on skiing.",
+          "easier": "Use gentler terrain and smaller movements.",
+          "harder": "Link more turns or increase the challenge progressively.",
+          "level": "Advanced"
+        }
+      ]
+    },
+    {
+      "techniqueId": "base-2",
+      "techniqueTitle": "Outside-ski balance",
+      "exercises": [
+        {
+          "title": "Outside-foot awareness",
+          "instruction": "Practise outside-foot awareness on appropriate terrain; observe the effect on skiing.",
+          "easier": "Use gentler terrain and smaller movements.",
+          "harder": "Link more turns or increase the challenge progressively.",
+          "level": "Beginner"
+        },
+        {
+          "title": "Garland balance",
+          "instruction": "Practise garland balance on appropriate terrain; observe the effect on skiing.",
+          "easier": "Use gentler terrain and smaller movements.",
+          "harder": "Link more turns or increase the challenge progressively.",
+          "level": "Intermediate"
+        },
+        {
+          "title": "Inside-ski taps",
+          "instruction": "Practise inside-ski taps on appropriate terrain; observe the effect on skiing.",
+          "easier": "Use gentler terrain and smaller movements.",
+          "harder": "Link more turns or increase the challenge progressively.",
+          "level": "Intermediate"
+        },
+        {
+          "title": "Inside-tail lift",
+          "instruction": "Practise inside-tail lift on appropriate terrain; observe the effect on skiing.",
+          "easier": "Use gentler terrain and smaller movements.",
+          "harder": "Link more turns or increase the challenge progressively.",
+          "level": "Advanced"
+        }
+      ]
+    },
+    {
+      "techniqueId": "base-3",
+      "techniqueTitle": "Edging",
+      "exercises": [
+        {
+          "title": "Edge-angle traverse",
+          "instruction": "Practise edge-angle traverse on appropriate terrain; observe the effect on skiing.",
+          "easier": "Use gentler terrain and smaller movements.",
+          "harder": "Link more turns or increase the challenge progressively.",
+          "level": "Beginner"
+        },
+        {
+          "title": "Garland grip",
+          "instruction": "Practise garland grip on appropriate terrain; observe the effect on skiing.",
+          "easier": "Use gentler terrain and smaller movements.",
+          "harder": "Link more turns or increase the challenge progressively.",
+          "level": "Intermediate"
+        },
+        {
+          "title": "Edge-release turns",
+          "instruction": "Practise edge-release turns on appropriate terrain; observe the effect on skiing.",
+          "easier": "Use gentler terrain and smaller movements.",
+          "harder": "Link more turns or increase the challenge progressively.",
+          "level": "Intermediate"
+        },
+        {
+          "title": "Railroad tracks",
+          "instruction": "Practise railroad tracks on appropriate terrain; observe the effect on skiing.",
+          "easier": "Use gentler terrain and smaller movements.",
+          "harder": "Link more turns or increase the challenge progressively.",
+          "level": "Advanced"
+        }
+      ]
+    },
+    {
+      "techniqueId": "base-4",
+      "techniqueTitle": "Steering / leg rotation",
+      "exercises": [
+        {
+          "title": "Follow the leader",
+          "instruction": "Practise follow the leader on appropriate terrain; observe the effect on skiing.",
+          "easier": "Use gentler terrain and smaller movements.",
+          "harder": "Link more turns or increase the challenge progressively.",
+          "level": "Beginner"
+        },
+        {
+          "title": "Garlands with quiet torso",
+          "instruction": "Practise garlands with quiet torso on appropriate terrain; observe the effect on skiing.",
+          "easier": "Use gentler terrain and smaller movements.",
+          "harder": "Link more turns or increase the challenge progressively.",
+          "level": "Intermediate"
+        },
+        {
+          "title": "Leg-steering corridor",
+          "instruction": "Practise leg-steering corridor on appropriate terrain; observe the effect on skiing.",
+          "easier": "Use gentler terrain and smaller movements.",
+          "harder": "Link more turns or increase the challenge progressively.",
+          "level": "Intermediate"
+        },
+        {
+          "title": "Pivot-slip introduction",
+          "instruction": "Practise pivot-slip introduction on appropriate terrain; observe the effect on skiing.",
+          "easier": "Use gentler terrain and smaller movements.",
+          "harder": "Link more turns or increase the challenge progressively.",
+          "level": "Advanced"
+        }
+      ]
+    },
+    {
+      "techniqueId": "base-5",
+      "techniqueTitle": "Turn shape / speed control",
+      "exercises": [
+        {
+          "title": "Follow round tracks",
+          "instruction": "Practise follow round tracks on appropriate terrain; observe the effect on skiing.",
+          "easier": "Use gentler terrain and smaller movements.",
+          "harder": "Link more turns or increase the challenge progressively.",
+          "level": "Beginner"
+        },
+        {
+          "title": "Round-turn corridor",
+          "instruction": "Practise round-turn corridor on appropriate terrain; observe the effect on skiing.",
+          "easier": "Use gentler terrain and smaller movements.",
+          "harder": "Link more turns or increase the challenge progressively.",
+          "level": "Intermediate"
+        },
+        {
+          "title": "Shape comparison",
+          "instruction": "Practise shape comparison on appropriate terrain; observe the effect on skiing.",
+          "easier": "Use gentler terrain and smaller movements.",
+          "harder": "Link more turns or increase the challenge progressively.",
+          "level": "Intermediate"
+        },
+        {
+          "title": "Consistent-speed challenge",
+          "instruction": "Practise consistent-speed challenge on appropriate terrain; observe the effect on skiing.",
+          "easier": "Use gentler terrain and smaller movements.",
+          "harder": "Link more turns or increase the challenge progressively.",
+          "level": "Advanced"
+        }
+      ]
+    },
+    {
+      "techniqueId": "base-6",
+      "techniqueTitle": "Earlier turn initiation",
+      "exercises": [
+        {
+          "title": "Linked shallow turns",
+          "instruction": "Practise linked shallow turns on appropriate terrain; observe the effect on skiing.",
+          "easier": "Use gentler terrain and smaller movements.",
+          "harder": "Link more turns or increase the challenge progressively.",
+          "level": "Beginner"
+        },
+        {
+          "title": "Transition counting",
+          "instruction": "Practise transition counting on appropriate terrain; observe the effect on skiing.",
+          "easier": "Use gentler terrain and smaller movements.",
+          "harder": "Link more turns or increase the challenge progressively.",
+          "level": "Intermediate"
+        },
+        {
+          "title": "Release-and-flow",
+          "instruction": "Practise release-and-flow on appropriate terrain; observe the effect on skiing.",
+          "easier": "Use gentler terrain and smaller movements.",
+          "harder": "Link more turns or increase the challenge progressively.",
+          "level": "Intermediate"
+        },
+        {
+          "title": "Garland to link",
+          "instruction": "Practise garland to link on appropriate terrain; observe the effect on skiing.",
+          "easier": "Use gentler terrain and smaller movements.",
+          "harder": "Link more turns or increase the challenge progressively.",
+          "level": "Advanced"
+        }
+      ]
+    },
+    {
+      "techniqueId": "base-7",
+      "techniqueTitle": "Pressure control",
+      "exercises": [
+        {
+          "title": "Smooth flex and extend",
+          "instruction": "Practise smooth flex and extend on appropriate terrain; observe the effect on skiing.",
+          "easier": "Use gentler terrain and smaller movements.",
+          "harder": "Link more turns or increase the challenge progressively.",
+          "level": "Beginner"
+        },
+        {
+          "title": "Pressure awareness",
+          "instruction": "Practise pressure awareness on appropriate terrain; observe the effect on skiing.",
+          "easier": "Use gentler terrain and smaller movements.",
+          "harder": "Link more turns or increase the challenge progressively.",
+          "level": "Intermediate"
+        },
+        {
+          "title": "Vary the radius",
+          "instruction": "Practise vary the radius on appropriate terrain; observe the effect on skiing.",
+          "easier": "Use gentler terrain and smaller movements.",
+          "harder": "Link more turns or increase the challenge progressively.",
+          "level": "Intermediate"
+        },
+        {
+          "title": "Small rollers",
+          "instruction": "Practise small rollers on appropriate terrain; observe the effect on skiing.",
+          "easier": "Use gentler terrain and smaller movements.",
+          "harder": "Link more turns or increase the challenge progressively.",
+          "level": "Advanced"
+        }
+      ]
+    },
+    {
+      "techniqueId": "base-8",
+      "techniqueTitle": "Short turns",
+      "exercises": [
+        {
+          "title": "Follow the leader",
+          "instruction": "Practise follow the leader on appropriate terrain; observe the effect on skiing.",
+          "easier": "Use gentler terrain and smaller movements.",
+          "harder": "Link more turns or increase the challenge progressively.",
+          "level": "Beginner"
+        },
+        {
+          "title": "Corridor shortening",
+          "instruction": "Practise corridor shortening on appropriate terrain; observe the effect on skiing.",
+          "easier": "Use gentler terrain and smaller movements.",
+          "harder": "Link more turns or increase the challenge progressively.",
+          "level": "Intermediate"
+        },
+        {
+          "title": "Ten-turn rhythm",
+          "instruction": "Practise ten-turn rhythm on appropriate terrain; observe the effect on skiing.",
+          "easier": "Use gentler terrain and smaller movements.",
+          "harder": "Link more turns or increase the challenge progressively.",
+          "level": "Intermediate"
+        },
+        {
+          "title": "Pole-touch rhythm",
+          "instruction": "Practise pole-touch rhythm on appropriate terrain; observe the effect on skiing.",
+          "easier": "Use gentler terrain and smaller movements.",
+          "harder": "Link more turns or increase the challenge progressively.",
+          "level": "Advanced"
+        }
+      ]
+    },
+    {
+      "techniqueId": "base-9",
+      "techniqueTitle": "Carving / clean edge grip",
+      "exercises": [
+        {
+          "title": "Track inspection",
+          "instruction": "Practise track inspection on appropriate terrain; observe the effect on skiing.",
+          "easier": "Use gentler terrain and smaller movements.",
+          "harder": "Link more turns or increase the challenge progressively.",
+          "level": "Beginner"
+        },
+        {
+          "title": "Railroad tracks",
+          "instruction": "Practise railroad tracks on appropriate terrain; observe the effect on skiing.",
+          "easier": "Use gentler terrain and smaller movements.",
+          "harder": "Link more turns or increase the challenge progressively.",
+          "level": "Intermediate"
+        },
+        {
+          "title": "Progressive edge build",
+          "instruction": "Practise progressive edge build on appropriate terrain; observe the effect on skiing.",
+          "easier": "Use gentler terrain and smaller movements.",
+          "harder": "Link more turns or increase the challenge progressively.",
+          "level": "Intermediate"
+        },
+        {
+          "title": "Linked clean arcs",
+          "instruction": "Practise linked clean arcs on appropriate terrain; observe the effect on skiing.",
+          "easier": "Use gentler terrain and smaller movements.",
+          "harder": "Link more turns or increase the challenge progressively.",
+          "level": "Advanced"
+        }
+      ]
+    },
+    {
+      "techniqueId": "base-10",
+      "techniqueTitle": "Pole touch",
+      "exercises": [
+        {
+          "title": "Static pole rehearsal",
+          "instruction": "Practise static pole rehearsal on appropriate terrain; observe the effect on skiing.",
+          "easier": "Use gentler terrain and smaller movements.",
+          "harder": "Link more turns or increase the challenge progressively.",
+          "level": "Beginner"
+        },
+        {
+          "title": "Traverse touches",
+          "instruction": "Practise traverse touches on appropriate terrain; observe the effect on skiing.",
+          "easier": "Use gentler terrain and smaller movements.",
+          "harder": "Link more turns or increase the challenge progressively.",
+          "level": "Intermediate"
+        },
+        {
+          "title": "Medium-turn timing",
+          "instruction": "Practise medium-turn timing on appropriate terrain; observe the effect on skiing.",
+          "easier": "Use gentler terrain and smaller movements.",
+          "harder": "Link more turns or increase the challenge progressively.",
+          "level": "Intermediate"
+        },
+        {
+          "title": "Short-turn rhythm",
+          "instruction": "Practise short-turn rhythm on appropriate terrain; observe the effect on skiing.",
+          "easier": "Use gentler terrain and smaller movements.",
+          "harder": "Link more turns or increase the challenge progressively.",
+          "level": "Advanced"
+        }
+      ]
+    }
+  ]
+}
