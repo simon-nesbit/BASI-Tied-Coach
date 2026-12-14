@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 7,
   "techniques": [
     {
       "techniqueId": "base-1",
@@ -7,31 +7,87 @@
       "exercises": [
         {
           "title": "Pressure-map turns",
-          "instruction": "Practise pressure-map turns on appropriate terrain; observe the effect on skiing.",
+          "instruction": "Practise pressure-map turns on suitable terrain and observe the result.",
           "easier": "Use gentler terrain and smaller movements.",
-          "harder": "Link more turns or increase the challenge progressively.",
-          "level": "Beginner"
+          "harder": "Link more turns with consistent control.",
+          "level": "Beginner",
+          "i18n": {
+            "fr": {
+              "title": "Repérer la pression sous les pieds",
+              "instruction": "Pratiquez « repérer la pression sous les pieds » sur un terrain adapté et observez le résultat.",
+              "easier": "Choisissez une pente plus douce et des mouvements réduits.",
+              "harder": "Enchaînez davantage de virages avec contrôle."
+            },
+            "de": {
+              "title": "Druckverteilung unter den Füßen",
+              "instruction": "Übe „Druckverteilung unter den Füßen“ auf geeignetem Gelände und beobachte die Wirkung.",
+              "easier": "Wähle leichteres Gelände und kleinere Bewegungen.",
+              "harder": "Verbinde mehr Schwünge mit guter Kontrolle."
+            }
+          }
         },
         {
           "title": "Ankle mobility traverse",
-          "instruction": "Practise ankle mobility traverse on appropriate terrain; observe the effect on skiing.",
+          "instruction": "Practise ankle mobility traverse on suitable terrain and observe the result.",
           "easier": "Use gentler terrain and smaller movements.",
-          "harder": "Link more turns or increase the challenge progressively.",
-          "level": "Intermediate"
+          "harder": "Link more turns with consistent control.",
+          "level": "Intermediate",
+          "i18n": {
+            "fr": {
+              "title": "Traversée avec mobilité des chevilles",
+              "instruction": "Pratiquez « traversée avec mobilité des chevilles » sur un terrain adapté et observez le résultat.",
+              "easier": "Choisissez une pente plus douce et des mouvements réduits.",
+              "harder": "Enchaînez davantage de virages avec contrôle."
+            },
+            "de": {
+              "title": "Queren mit beweglichen Sprunggelenken",
+              "instruction": "Übe „Queren mit beweglichen Sprunggelenken“ auf geeignetem Gelände und beobachte die Wirkung.",
+              "easier": "Wähle leichteres Gelände und kleinere Bewegungen.",
+              "harder": "Verbinde mehr Schwünge mit guter Kontrolle."
+            }
+          }
         },
         {
           "title": "Find the middle",
-          "instruction": "Practise find the middle on appropriate terrain; observe the effect on skiing.",
+          "instruction": "Practise find the middle on suitable terrain and observe the result.",
           "easier": "Use gentler terrain and smaller movements.",
-          "harder": "Link more turns or increase the challenge progressively.",
-          "level": "Intermediate"
+          "harder": "Link more turns with consistent control.",
+          "level": "Intermediate",
+          "i18n": {
+            "fr": {
+              "title": "Trouver la position centrée",
+              "instruction": "Pratiquez « trouver la position centrée » sur un terrain adapté et observez le résultat.",
+              "easier": "Choisissez une pente plus douce et des mouvements réduits.",
+              "harder": "Enchaînez davantage de virages avec contrôle."
+            },
+            "de": {
+              "title": "Die Mittelposition finden",
+              "instruction": "Übe „Die Mittelposition finden“ auf geeignetem Gelände und beobachte die Wirkung.",
+              "easier": "Wähle leichteres Gelände und kleinere Bewegungen.",
+              "harder": "Verbinde mehr Schwünge mit guter Kontrolle."
+            }
+          }
         },
         {
           "title": "Terrain-following legs",
-          "instruction": "Practise terrain-following legs on appropriate terrain; observe the effect on skiing.",
+          "instruction": "Practise terrain-following legs on suitable terrain and observe the result.",
           "easier": "Use gentler terrain and smaller movements.",
-          "harder": "Link more turns or increase the challenge progressively.",
-          "level": "Advanced"
+          "harder": "Link more turns with consistent control.",
+          "level": "Advanced",
+          "i18n": {
+            "fr": {
+              "title": "Jambes qui suivent le terrain",
+              "instruction": "Pratiquez « jambes qui suivent le terrain » sur un terrain adapté et observez le résultat.",
+              "easier": "Choisissez une pente plus douce et des mouvements réduits.",
+              "harder": "Enchaînez davantage de virages avec contrôle."
+            },
+            "de": {
+              "title": "Gelände mit den Beinen ausgleichen",
+              "instruction": "Übe „Gelände mit den Beinen ausgleichen“ auf geeignetem Gelände und beobachte die Wirkung.",
+              "easier": "Wähle leichteres Gelände und kleinere Bewegungen.",
+              "harder": "Verbinde mehr Schwünge mit guter Kontrolle."
+            }
+          }
         }
       ]
     },
@@ -41,31 +97,87 @@
       "exercises": [
         {
           "title": "Outside-foot awareness",
-          "instruction": "Practise outside-foot awareness on appropriate terrain; observe the effect on skiing.",
+          "instruction": "Practise outside-foot awareness on suitable terrain and observe the result.",
           "easier": "Use gentler terrain and smaller movements.",
-          "harder": "Link more turns or increase the challenge progressively.",
-          "level": "Beginner"
+          "harder": "Link more turns with consistent control.",
+          "level": "Beginner",
+          "i18n": {
+            "fr": {
+              "title": "Sentir le pied extérieur",
+              "instruction": "Pratiquez « sentir le pied extérieur » sur un terrain adapté et observez le résultat.",
+              "easier": "Choisissez une pente plus douce et des mouvements réduits.",
+              "harder": "Enchaînez davantage de virages avec contrôle."
+            },
+            "de": {
+              "title": "Außenfuß wahrnehmen",
+              "instruction": "Übe „Außenfuß wahrnehmen“ auf geeignetem Gelände und beobachte die Wirkung.",
+              "easier": "Wähle leichteres Gelände und kleinere Bewegungen.",
+              "harder": "Verbinde mehr Schwünge mit guter Kontrolle."
+            }
+          }
         },
         {
           "title": "Garland balance",
-          "instruction": "Practise garland balance on appropriate terrain; observe the effect on skiing.",
+          "instruction": "Practise garland balance on suitable terrain and observe the result.",
           "easier": "Use gentler terrain and smaller movements.",
-          "harder": "Link more turns or increase the challenge progressively.",
-          "level": "Intermediate"
+          "harder": "Link more turns with consistent control.",
+          "level": "Intermediate",
+          "i18n": {
+            "fr": {
+              "title": "Équilibre en guirlandes",
+              "instruction": "Pratiquez « équilibre en guirlandes » sur un terrain adapté et observez le résultat.",
+              "easier": "Choisissez une pente plus douce et des mouvements réduits.",
+              "harder": "Enchaînez davantage de virages avec contrôle."
+            },
+            "de": {
+              "title": "Balance in Girlanden",
+              "instruction": "Übe „Balance in Girlanden“ auf geeignetem Gelände und beobachte die Wirkung.",
+              "easier": "Wähle leichteres Gelände und kleinere Bewegungen.",
+              "harder": "Verbinde mehr Schwünge mit guter Kontrolle."
+            }
+          }
         },
         {
           "title": "Inside-ski taps",
-          "instruction": "Practise inside-ski taps on appropriate terrain; observe the effect on skiing.",
+          "instruction": "Practise inside-ski taps on suitable terrain and observe the result.",
           "easier": "Use gentler terrain and smaller movements.",
-          "harder": "Link more turns or increase the challenge progressively.",
-          "level": "Intermediate"
+          "harder": "Link more turns with consistent control.",
+          "level": "Intermediate",
+          "i18n": {
+            "fr": {
+              "title": "Toucher léger du ski intérieur",
+              "instruction": "Pratiquez « toucher léger du ski intérieur » sur un terrain adapté et observez le résultat.",
+              "easier": "Choisissez une pente plus douce et des mouvements réduits.",
+              "harder": "Enchaînez davantage de virages avec contrôle."
+            },
+            "de": {
+              "title": "Innenski leicht antippen",
+              "instruction": "Übe „Innenski leicht antippen“ auf geeignetem Gelände und beobachte die Wirkung.",
+              "easier": "Wähle leichteres Gelände und kleinere Bewegungen.",
+              "harder": "Verbinde mehr Schwünge mit guter Kontrolle."
+            }
+          }
         },
         {
           "title": "Inside-tail lift",
-          "instruction": "Practise inside-tail lift on appropriate terrain; observe the effect on skiing.",
+          "instruction": "Practise inside-tail lift on suitable terrain and observe the result.",
           "easier": "Use gentler terrain and smaller movements.",
-          "harder": "Link more turns or increase the challenge progressively.",
-          "level": "Advanced"
+          "harder": "Link more turns with consistent control.",
+          "level": "Advanced",
+          "i18n": {
+            "fr": {
+              "title": "Lever le talon du ski intérieur",
+              "instruction": "Pratiquez « lever le talon du ski intérieur » sur un terrain adapté et observez le résultat.",
+              "easier": "Choisissez une pente plus douce et des mouvements réduits.",
+              "harder": "Enchaînez davantage de virages avec contrôle."
+            },
+            "de": {
+              "title": "Innenskiende anheben",
+              "instruction": "Übe „Innenskiende anheben“ auf geeignetem Gelände und beobachte die Wirkung.",
+              "easier": "Wähle leichteres Gelände und kleinere Bewegungen.",
+              "harder": "Verbinde mehr Schwünge mit guter Kontrolle."
+            }
+          }
         }
       ]
     },
@@ -75,31 +187,87 @@
       "exercises": [
         {
           "title": "Edge-angle traverse",
-          "instruction": "Practise edge-angle traverse on appropriate terrain; observe the effect on skiing.",
+          "instruction": "Practise edge-angle traverse on suitable terrain and observe the result.",
           "easier": "Use gentler terrain and smaller movements.",
-          "harder": "Link more turns or increase the challenge progressively.",
-          "level": "Beginner"
+          "harder": "Link more turns with consistent control.",
+          "level": "Beginner",
+          "i18n": {
+            "fr": {
+              "title": "Traversée avec variation de prise de carre",
+              "instruction": "Pratiquez « traversée avec variation de prise de carre » sur un terrain adapté et observez le résultat.",
+              "easier": "Choisissez une pente plus douce et des mouvements réduits.",
+              "harder": "Enchaînez davantage de virages avec contrôle."
+            },
+            "de": {
+              "title": "Kantwinkel beim Queren variieren",
+              "instruction": "Übe „Kantwinkel beim Queren variieren“ auf geeignetem Gelände und beobachte die Wirkung.",
+              "easier": "Wähle leichteres Gelände und kleinere Bewegungen.",
+              "harder": "Verbinde mehr Schwünge mit guter Kontrolle."
+            }
+          }
         },
         {
           "title": "Garland grip",
-          "instruction": "Practise garland grip on appropriate terrain; observe the effect on skiing.",
+          "instruction": "Practise garland grip on suitable terrain and observe the result.",
           "easier": "Use gentler terrain and smaller movements.",
-          "harder": "Link more turns or increase the challenge progressively.",
-          "level": "Intermediate"
+          "harder": "Link more turns with consistent control.",
+          "level": "Intermediate",
+          "i18n": {
+            "fr": {
+              "title": "Accroche en guirlandes",
+              "instruction": "Pratiquez « accroche en guirlandes » sur un terrain adapté et observez le résultat.",
+              "easier": "Choisissez une pente plus douce et des mouvements réduits.",
+              "harder": "Enchaînez davantage de virages avec contrôle."
+            },
+            "de": {
+              "title": "Kantengriff in Girlanden",
+              "instruction": "Übe „Kantengriff in Girlanden“ auf geeignetem Gelände und beobachte die Wirkung.",
+              "easier": "Wähle leichteres Gelände und kleinere Bewegungen.",
+              "harder": "Verbinde mehr Schwünge mit guter Kontrolle."
+            }
+          }
         },
         {
           "title": "Edge-release turns",
-          "instruction": "Practise edge-release turns on appropriate terrain; observe the effect on skiing.",
+          "instruction": "Practise edge-release turns on suitable terrain and observe the result.",
           "easier": "Use gentler terrain and smaller movements.",
-          "harder": "Link more turns or increase the challenge progressively.",
-          "level": "Intermediate"
+          "harder": "Link more turns with consistent control.",
+          "level": "Intermediate",
+          "i18n": {
+            "fr": {
+              "title": "Virages avec relâchement des carres",
+              "instruction": "Pratiquez « virages avec relâchement des carres » sur un terrain adapté et observez le résultat.",
+              "easier": "Choisissez une pente plus douce et des mouvements réduits.",
+              "harder": "Enchaînez davantage de virages avec contrôle."
+            },
+            "de": {
+              "title": "Schwünge mit Kantenlösen",
+              "instruction": "Übe „Schwünge mit Kantenlösen“ auf geeignetem Gelände und beobachte die Wirkung.",
+              "easier": "Wähle leichteres Gelände und kleinere Bewegungen.",
+              "harder": "Verbinde mehr Schwünge mit guter Kontrolle."
+            }
+          }
         },
         {
           "title": "Railroad tracks",
-          "instruction": "Practise railroad tracks on appropriate terrain; observe the effect on skiing.",
+          "instruction": "Practise railroad tracks on suitable terrain and observe the result.",
           "easier": "Use gentler terrain and smaller movements.",
-          "harder": "Link more turns or increase the challenge progressively.",
-          "level": "Advanced"
+          "harder": "Link more turns with consistent control.",
+          "level": "Advanced",
+          "i18n": {
+            "fr": {
+              "title": "Traces parallèles sur les carres",
+              "instruction": "Pratiquez « traces parallèles sur les carres » sur un terrain adapté et observez le résultat.",
+              "easier": "Choisissez une pente plus douce et des mouvements réduits.",
+              "harder": "Enchaînez davantage de virages avec contrôle."
+            },
+            "de": {
+              "title": "Schienenartige Carvingspuren",
+              "instruction": "Übe „Schienenartige Carvingspuren“ auf geeignetem Gelände und beobachte die Wirkung.",
+              "easier": "Wähle leichteres Gelände und kleinere Bewegungen.",
+              "harder": "Verbinde mehr Schwünge mit guter Kontrolle."
+            }
+          }
         }
       ]
     },
@@ -109,31 +277,87 @@
       "exercises": [
         {
           "title": "Follow the leader",
-          "instruction": "Practise follow the leader on appropriate terrain; observe the effect on skiing.",
+          "instruction": "Practise follow the leader on suitable terrain and observe the result.",
           "easier": "Use gentler terrain and smaller movements.",
-          "harder": "Link more turns or increase the challenge progressively.",
-          "level": "Beginner"
+          "harder": "Link more turns with consistent control.",
+          "level": "Beginner",
+          "i18n": {
+            "fr": {
+              "title": "Suivre le moniteur",
+              "instruction": "Pratiquez « suivre le moniteur » sur un terrain adapté et observez le résultat.",
+              "easier": "Choisissez une pente plus douce et des mouvements réduits.",
+              "harder": "Enchaînez davantage de virages avec contrôle."
+            },
+            "de": {
+              "title": "Dem Lehrer folgen",
+              "instruction": "Übe „Dem Lehrer folgen“ auf geeignetem Gelände und beobachte die Wirkung.",
+              "easier": "Wähle leichteres Gelände und kleinere Bewegungen.",
+              "harder": "Verbinde mehr Schwünge mit guter Kontrolle."
+            }
+          }
         },
         {
           "title": "Garlands with quiet torso",
-          "instruction": "Practise garlands with quiet torso on appropriate terrain; observe the effect on skiing.",
+          "instruction": "Practise garlands with quiet torso on suitable terrain and observe the result.",
           "easier": "Use gentler terrain and smaller movements.",
-          "harder": "Link more turns or increase the challenge progressively.",
-          "level": "Intermediate"
+          "harder": "Link more turns with consistent control.",
+          "level": "Intermediate",
+          "i18n": {
+            "fr": {
+              "title": "Guirlandes avec buste calme",
+              "instruction": "Pratiquez « guirlandes avec buste calme » sur un terrain adapté et observez le résultat.",
+              "easier": "Choisissez une pente plus douce et des mouvements réduits.",
+              "harder": "Enchaînez davantage de virages avec contrôle."
+            },
+            "de": {
+              "title": "Girlanden mit ruhigem Oberkörper",
+              "instruction": "Übe „Girlanden mit ruhigem Oberkörper“ auf geeignetem Gelände und beobachte die Wirkung.",
+              "easier": "Wähle leichteres Gelände und kleinere Bewegungen.",
+              "harder": "Verbinde mehr Schwünge mit guter Kontrolle."
+            }
+          }
         },
         {
           "title": "Leg-steering corridor",
-          "instruction": "Practise leg-steering corridor on appropriate terrain; observe the effect on skiing.",
+          "instruction": "Practise leg-steering corridor on suitable terrain and observe the result.",
           "easier": "Use gentler terrain and smaller movements.",
-          "harder": "Link more turns or increase the challenge progressively.",
-          "level": "Intermediate"
+          "harder": "Link more turns with consistent control.",
+          "level": "Intermediate",
+          "i18n": {
+            "fr": {
+              "title": "Couloir de pilotage des jambes",
+              "instruction": "Pratiquez « couloir de pilotage des jambes » sur un terrain adapté et observez le résultat.",
+              "easier": "Choisissez une pente plus douce et des mouvements réduits.",
+              "harder": "Enchaînez davantage de virages avec contrôle."
+            },
+            "de": {
+              "title": "Beinsteuerung im Korridor",
+              "instruction": "Übe „Beinsteuerung im Korridor“ auf geeignetem Gelände und beobachte die Wirkung.",
+              "easier": "Wähle leichteres Gelände und kleinere Bewegungen.",
+              "harder": "Verbinde mehr Schwünge mit guter Kontrolle."
+            }
+          }
         },
         {
           "title": "Pivot-slip introduction",
-          "instruction": "Practise pivot-slip introduction on appropriate terrain; observe the effect on skiing.",
+          "instruction": "Practise pivot-slip introduction on suitable terrain and observe the result.",
           "easier": "Use gentler terrain and smaller movements.",
-          "harder": "Link more turns or increase the challenge progressively.",
-          "level": "Advanced"
+          "harder": "Link more turns with consistent control.",
+          "level": "Advanced",
+          "i18n": {
+            "fr": {
+              "title": "Introduction au dérapage pivoté",
+              "instruction": "Pratiquez « introduction au dérapage pivoté » sur un terrain adapté et observez le résultat.",
+              "easier": "Choisissez une pente plus douce et des mouvements réduits.",
+              "harder": "Enchaînez davantage de virages avec contrôle."
+            },
+            "de": {
+              "title": "Einführung ins Pivotieren",
+              "instruction": "Übe „Einführung ins Pivotieren“ auf geeignetem Gelände und beobachte die Wirkung.",
+              "easier": "Wähle leichteres Gelände und kleinere Bewegungen.",
+              "harder": "Verbinde mehr Schwünge mit guter Kontrolle."
+            }
+          }
         }
       ]
     },
@@ -143,31 +367,87 @@
       "exercises": [
         {
           "title": "Follow round tracks",
-          "instruction": "Practise follow round tracks on appropriate terrain; observe the effect on skiing.",
+          "instruction": "Practise follow round tracks on suitable terrain and observe the result.",
           "easier": "Use gentler terrain and smaller movements.",
-          "harder": "Link more turns or increase the challenge progressively.",
-          "level": "Beginner"
+          "harder": "Link more turns with consistent control.",
+          "level": "Beginner",
+          "i18n": {
+            "fr": {
+              "title": "Suivre des traces arrondies",
+              "instruction": "Pratiquez « suivre des traces arrondies » sur un terrain adapté et observez le résultat.",
+              "easier": "Choisissez une pente plus douce et des mouvements réduits.",
+              "harder": "Enchaînez davantage de virages avec contrôle."
+            },
+            "de": {
+              "title": "Runden Spuren folgen",
+              "instruction": "Übe „Runden Spuren folgen“ auf geeignetem Gelände und beobachte die Wirkung.",
+              "easier": "Wähle leichteres Gelände und kleinere Bewegungen.",
+              "harder": "Verbinde mehr Schwünge mit guter Kontrolle."
+            }
+          }
         },
         {
           "title": "Round-turn corridor",
-          "instruction": "Practise round-turn corridor on appropriate terrain; observe the effect on skiing.",
+          "instruction": "Practise round-turn corridor on suitable terrain and observe the result.",
           "easier": "Use gentler terrain and smaller movements.",
-          "harder": "Link more turns or increase the challenge progressively.",
-          "level": "Intermediate"
+          "harder": "Link more turns with consistent control.",
+          "level": "Intermediate",
+          "i18n": {
+            "fr": {
+              "title": "Couloir de virages arrondis",
+              "instruction": "Pratiquez « couloir de virages arrondis » sur un terrain adapté et observez le résultat.",
+              "easier": "Choisissez une pente plus douce et des mouvements réduits.",
+              "harder": "Enchaînez davantage de virages avec contrôle."
+            },
+            "de": {
+              "title": "Korridor für runde Schwünge",
+              "instruction": "Übe „Korridor für runde Schwünge“ auf geeignetem Gelände und beobachte die Wirkung.",
+              "easier": "Wähle leichteres Gelände und kleinere Bewegungen.",
+              "harder": "Verbinde mehr Schwünge mit guter Kontrolle."
+            }
+          }
         },
         {
           "title": "Shape comparison",
-          "instruction": "Practise shape comparison on appropriate terrain; observe the effect on skiing.",
+          "instruction": "Practise shape comparison on suitable terrain and observe the result.",
           "easier": "Use gentler terrain and smaller movements.",
-          "harder": "Link more turns or increase the challenge progressively.",
-          "level": "Intermediate"
+          "harder": "Link more turns with consistent control.",
+          "level": "Intermediate",
+          "i18n": {
+            "fr": {
+              "title": "Comparer les formes de virage",
+              "instruction": "Pratiquez « comparer les formes de virage » sur un terrain adapté et observez le résultat.",
+              "easier": "Choisissez une pente plus douce et des mouvements réduits.",
+              "harder": "Enchaînez davantage de virages avec contrôle."
+            },
+            "de": {
+              "title": "Schwungformen vergleichen",
+              "instruction": "Übe „Schwungformen vergleichen“ auf geeignetem Gelände und beobachte die Wirkung.",
+              "easier": "Wähle leichteres Gelände und kleinere Bewegungen.",
+              "harder": "Verbinde mehr Schwünge mit guter Kontrolle."
+            }
+          }
         },
         {
           "title": "Consistent-speed challenge",
-          "instruction": "Practise consistent-speed challenge on appropriate terrain; observe the effect on skiing.",
+          "instruction": "Practise consistent-speed challenge on suitable terrain and observe the result.",
           "easier": "Use gentler terrain and smaller movements.",
-          "harder": "Link more turns or increase the challenge progressively.",
-          "level": "Advanced"
+          "harder": "Link more turns with consistent control.",
+          "level": "Advanced",
+          "i18n": {
+            "fr": {
+              "title": "Défi de vitesse régulière",
+              "instruction": "Pratiquez « défi de vitesse régulière » sur un terrain adapté et observez le résultat.",
+              "easier": "Choisissez une pente plus douce et des mouvements réduits.",
+              "harder": "Enchaînez davantage de virages avec contrôle."
+            },
+            "de": {
+              "title": "Gleichmäßiges Tempo halten",
+              "instruction": "Übe „Gleichmäßiges Tempo halten“ auf geeignetem Gelände und beobachte die Wirkung.",
+              "easier": "Wähle leichteres Gelände und kleinere Bewegungen.",
+              "harder": "Verbinde mehr Schwünge mit guter Kontrolle."
+            }
+          }
         }
       ]
     },
@@ -177,31 +457,87 @@
       "exercises": [
         {
           "title": "Linked shallow turns",
-          "instruction": "Practise linked shallow turns on appropriate terrain; observe the effect on skiing.",
+          "instruction": "Practise linked shallow turns on suitable terrain and observe the result.",
           "easier": "Use gentler terrain and smaller movements.",
-          "harder": "Link more turns or increase the challenge progressively.",
-          "level": "Beginner"
+          "harder": "Link more turns with consistent control.",
+          "level": "Beginner",
+          "i18n": {
+            "fr": {
+              "title": "Enchaîner des virages peu marqués",
+              "instruction": "Pratiquez « enchaîner des virages peu marqués » sur un terrain adapté et observez le résultat.",
+              "easier": "Choisissez une pente plus douce et des mouvements réduits.",
+              "harder": "Enchaînez davantage de virages avec contrôle."
+            },
+            "de": {
+              "title": "Flache Schwünge verbinden",
+              "instruction": "Übe „Flache Schwünge verbinden“ auf geeignetem Gelände und beobachte die Wirkung.",
+              "easier": "Wähle leichteres Gelände und kleinere Bewegungen.",
+              "harder": "Verbinde mehr Schwünge mit guter Kontrolle."
+            }
+          }
         },
         {
           "title": "Transition counting",
-          "instruction": "Practise transition counting on appropriate terrain; observe the effect on skiing.",
+          "instruction": "Practise transition counting on suitable terrain and observe the result.",
           "easier": "Use gentler terrain and smaller movements.",
-          "harder": "Link more turns or increase the challenge progressively.",
-          "level": "Intermediate"
+          "harder": "Link more turns with consistent control.",
+          "level": "Intermediate",
+          "i18n": {
+            "fr": {
+              "title": "Compter le rythme des transitions",
+              "instruction": "Pratiquez « compter le rythme des transitions » sur un terrain adapté et observez le résultat.",
+              "easier": "Choisissez une pente plus douce et des mouvements réduits.",
+              "harder": "Enchaînez davantage de virages avec contrôle."
+            },
+            "de": {
+              "title": "Übergänge im Rhythmus zählen",
+              "instruction": "Übe „Übergänge im Rhythmus zählen“ auf geeignetem Gelände und beobachte die Wirkung.",
+              "easier": "Wähle leichteres Gelände und kleinere Bewegungen.",
+              "harder": "Verbinde mehr Schwünge mit guter Kontrolle."
+            }
+          }
         },
         {
           "title": "Release-and-flow",
-          "instruction": "Practise release-and-flow on appropriate terrain; observe the effect on skiing.",
+          "instruction": "Practise release-and-flow on suitable terrain and observe the result.",
           "easier": "Use gentler terrain and smaller movements.",
-          "harder": "Link more turns or increase the challenge progressively.",
-          "level": "Intermediate"
+          "harder": "Link more turns with consistent control.",
+          "level": "Intermediate",
+          "i18n": {
+            "fr": {
+              "title": "Relâcher et enchaîner",
+              "instruction": "Pratiquez « relâcher et enchaîner » sur un terrain adapté et observez le résultat.",
+              "easier": "Choisissez une pente plus douce et des mouvements réduits.",
+              "harder": "Enchaînez davantage de virages avec contrôle."
+            },
+            "de": {
+              "title": "Lösen und fließen",
+              "instruction": "Übe „Lösen und fließen“ auf geeignetem Gelände und beobachte die Wirkung.",
+              "easier": "Wähle leichteres Gelände und kleinere Bewegungen.",
+              "harder": "Verbinde mehr Schwünge mit guter Kontrolle."
+            }
+          }
         },
         {
           "title": "Garland to link",
-          "instruction": "Practise garland to link on appropriate terrain; observe the effect on skiing.",
+          "instruction": "Practise garland to link on suitable terrain and observe the result.",
           "easier": "Use gentler terrain and smaller movements.",
-          "harder": "Link more turns or increase the challenge progressively.",
-          "level": "Advanced"
+          "harder": "Link more turns with consistent control.",
+          "level": "Advanced",
+          "i18n": {
+            "fr": {
+              "title": "Des guirlandes aux virages enchaînés",
+              "instruction": "Pratiquez « des guirlandes aux virages enchaînés » sur un terrain adapté et observez le résultat.",
+              "easier": "Choisissez une pente plus douce et des mouvements réduits.",
+              "harder": "Enchaînez davantage de virages avec contrôle."
+            },
+            "de": {
+              "title": "Von Girlanden zu verbundenen Schwüngen",
+              "instruction": "Übe „Von Girlanden zu verbundenen Schwüngen“ auf geeignetem Gelände und beobachte die Wirkung.",
+              "easier": "Wähle leichteres Gelände und kleinere Bewegungen.",
+              "harder": "Verbinde mehr Schwünge mit guter Kontrolle."
+            }
+          }
         }
       ]
     },
@@ -211,31 +547,87 @@
       "exercises": [
         {
           "title": "Smooth flex and extend",
-          "instruction": "Practise smooth flex and extend on appropriate terrain; observe the effect on skiing.",
+          "instruction": "Practise smooth flex and extend on suitable terrain and observe the result.",
           "easier": "Use gentler terrain and smaller movements.",
-          "harder": "Link more turns or increase the challenge progressively.",
-          "level": "Beginner"
+          "harder": "Link more turns with consistent control.",
+          "level": "Beginner",
+          "i18n": {
+            "fr": {
+              "title": "Flexion-extension fluide",
+              "instruction": "Pratiquez « flexion-extension fluide » sur un terrain adapté et observez le résultat.",
+              "easier": "Choisissez une pente plus douce et des mouvements réduits.",
+              "harder": "Enchaînez davantage de virages avec contrôle."
+            },
+            "de": {
+              "title": "Sanftes Beugen und Strecken",
+              "instruction": "Übe „Sanftes Beugen und Strecken“ auf geeignetem Gelände und beobachte die Wirkung.",
+              "easier": "Wähle leichteres Gelände und kleinere Bewegungen.",
+              "harder": "Verbinde mehr Schwünge mit guter Kontrolle."
+            }
+          }
         },
         {
           "title": "Pressure awareness",
-          "instruction": "Practise pressure awareness on appropriate terrain; observe the effect on skiing.",
+          "instruction": "Practise pressure awareness on suitable terrain and observe the result.",
           "easier": "Use gentler terrain and smaller movements.",
-          "harder": "Link more turns or increase the challenge progressively.",
-          "level": "Intermediate"
+          "harder": "Link more turns with consistent control.",
+          "level": "Intermediate",
+          "i18n": {
+            "fr": {
+              "title": "Perception de la pression",
+              "instruction": "Pratiquez « perception de la pression » sur un terrain adapté et observez le résultat.",
+              "easier": "Choisissez une pente plus douce et des mouvements réduits.",
+              "harder": "Enchaînez davantage de virages avec contrôle."
+            },
+            "de": {
+              "title": "Druck bewusst wahrnehmen",
+              "instruction": "Übe „Druck bewusst wahrnehmen“ auf geeignetem Gelände und beobachte die Wirkung.",
+              "easier": "Wähle leichteres Gelände und kleinere Bewegungen.",
+              "harder": "Verbinde mehr Schwünge mit guter Kontrolle."
+            }
+          }
         },
         {
           "title": "Vary the radius",
-          "instruction": "Practise vary the radius on appropriate terrain; observe the effect on skiing.",
+          "instruction": "Practise vary the radius on suitable terrain and observe the result.",
           "easier": "Use gentler terrain and smaller movements.",
-          "harder": "Link more turns or increase the challenge progressively.",
-          "level": "Intermediate"
+          "harder": "Link more turns with consistent control.",
+          "level": "Intermediate",
+          "i18n": {
+            "fr": {
+              "title": "Varier le rayon des virages",
+              "instruction": "Pratiquez « varier le rayon des virages » sur un terrain adapté et observez le résultat.",
+              "easier": "Choisissez une pente plus douce et des mouvements réduits.",
+              "harder": "Enchaînez davantage de virages avec contrôle."
+            },
+            "de": {
+              "title": "Schwungradius variieren",
+              "instruction": "Übe „Schwungradius variieren“ auf geeignetem Gelände und beobachte die Wirkung.",
+              "easier": "Wähle leichteres Gelände und kleinere Bewegungen.",
+              "harder": "Verbinde mehr Schwünge mit guter Kontrolle."
+            }
+          }
         },
         {
           "title": "Small rollers",
-          "instruction": "Practise small rollers on appropriate terrain; observe the effect on skiing.",
+          "instruction": "Practise small rollers on suitable terrain and observe the result.",
           "easier": "Use gentler terrain and smaller movements.",
-          "harder": "Link more turns or increase the challenge progressively.",
-          "level": "Advanced"
+          "harder": "Link more turns with consistent control.",
+          "level": "Advanced",
+          "i18n": {
+            "fr": {
+              "title": "Petites ondulations du terrain",
+              "instruction": "Pratiquez « petites ondulations du terrain » sur un terrain adapté et observez le résultat.",
+              "easier": "Choisissez une pente plus douce et des mouvements réduits.",
+              "harder": "Enchaînez davantage de virages avec contrôle."
+            },
+            "de": {
+              "title": "Kleine Bodenwellen",
+              "instruction": "Übe „Kleine Bodenwellen“ auf geeignetem Gelände und beobachte die Wirkung.",
+              "easier": "Wähle leichteres Gelände und kleinere Bewegungen.",
+              "harder": "Verbinde mehr Schwünge mit guter Kontrolle."
+            }
+          }
         }
       ]
     },
@@ -245,31 +637,87 @@
       "exercises": [
         {
           "title": "Follow the leader",
-          "instruction": "Practise follow the leader on appropriate terrain; observe the effect on skiing.",
+          "instruction": "Practise follow the leader on suitable terrain and observe the result.",
           "easier": "Use gentler terrain and smaller movements.",
-          "harder": "Link more turns or increase the challenge progressively.",
-          "level": "Beginner"
+          "harder": "Link more turns with consistent control.",
+          "level": "Beginner",
+          "i18n": {
+            "fr": {
+              "title": "Suivre le moniteur",
+              "instruction": "Pratiquez « suivre le moniteur » sur un terrain adapté et observez le résultat.",
+              "easier": "Choisissez une pente plus douce et des mouvements réduits.",
+              "harder": "Enchaînez davantage de virages avec contrôle."
+            },
+            "de": {
+              "title": "Dem Lehrer folgen",
+              "instruction": "Übe „Dem Lehrer folgen“ auf geeignetem Gelände und beobachte die Wirkung.",
+              "easier": "Wähle leichteres Gelände und kleinere Bewegungen.",
+              "harder": "Verbinde mehr Schwünge mit guter Kontrolle."
+            }
+          }
         },
         {
           "title": "Corridor shortening",
-          "instruction": "Practise corridor shortening on appropriate terrain; observe the effect on skiing.",
+          "instruction": "Practise corridor shortening on suitable terrain and observe the result.",
           "easier": "Use gentler terrain and smaller movements.",
-          "harder": "Link more turns or increase the challenge progressively.",
-          "level": "Intermediate"
+          "harder": "Link more turns with consistent control.",
+          "level": "Intermediate",
+          "i18n": {
+            "fr": {
+              "title": "Réduire la largeur du couloir",
+              "instruction": "Pratiquez « réduire la largeur du couloir » sur un terrain adapté et observez le résultat.",
+              "easier": "Choisissez une pente plus douce et des mouvements réduits.",
+              "harder": "Enchaînez davantage de virages avec contrôle."
+            },
+            "de": {
+              "title": "Korridor schrittweise verengen",
+              "instruction": "Übe „Korridor schrittweise verengen“ auf geeignetem Gelände und beobachte die Wirkung.",
+              "easier": "Wähle leichteres Gelände und kleinere Bewegungen.",
+              "harder": "Verbinde mehr Schwünge mit guter Kontrolle."
+            }
+          }
         },
         {
           "title": "Ten-turn rhythm",
-          "instruction": "Practise ten-turn rhythm on appropriate terrain; observe the effect on skiing.",
+          "instruction": "Practise ten-turn rhythm on suitable terrain and observe the result.",
           "easier": "Use gentler terrain and smaller movements.",
-          "harder": "Link more turns or increase the challenge progressively.",
-          "level": "Intermediate"
+          "harder": "Link more turns with consistent control.",
+          "level": "Intermediate",
+          "i18n": {
+            "fr": {
+              "title": "Rythme sur dix virages",
+              "instruction": "Pratiquez « rythme sur dix virages » sur un terrain adapté et observez le résultat.",
+              "easier": "Choisissez une pente plus douce et des mouvements réduits.",
+              "harder": "Enchaînez davantage de virages avec contrôle."
+            },
+            "de": {
+              "title": "Rhythmus über zehn Schwünge",
+              "instruction": "Übe „Rhythmus über zehn Schwünge“ auf geeignetem Gelände und beobachte die Wirkung.",
+              "easier": "Wähle leichteres Gelände und kleinere Bewegungen.",
+              "harder": "Verbinde mehr Schwünge mit guter Kontrolle."
+            }
+          }
         },
         {
           "title": "Pole-touch rhythm",
-          "instruction": "Practise pole-touch rhythm on appropriate terrain; observe the effect on skiing.",
+          "instruction": "Practise pole-touch rhythm on suitable terrain and observe the result.",
           "easier": "Use gentler terrain and smaller movements.",
-          "harder": "Link more turns or increase the challenge progressively.",
-          "level": "Advanced"
+          "harder": "Link more turns with consistent control.",
+          "level": "Advanced",
+          "i18n": {
+            "fr": {
+              "title": "Rythme avec toucher de bâton",
+              "instruction": "Pratiquez « rythme avec toucher de bâton » sur un terrain adapté et observez le résultat.",
+              "easier": "Choisissez une pente plus douce et des mouvements réduits.",
+              "harder": "Enchaînez davantage de virages avec contrôle."
+            },
+            "de": {
+              "title": "Stockeinsatz im Rhythmus",
+              "instruction": "Übe „Stockeinsatz im Rhythmus“ auf geeignetem Gelände und beobachte die Wirkung.",
+              "easier": "Wähle leichteres Gelände und kleinere Bewegungen.",
+              "harder": "Verbinde mehr Schwünge mit guter Kontrolle."
+            }
+          }
         }
       ]
     },
@@ -279,31 +727,87 @@
       "exercises": [
         {
           "title": "Track inspection",
-          "instruction": "Practise track inspection on appropriate terrain; observe the effect on skiing.",
+          "instruction": "Practise track inspection on suitable terrain and observe the result.",
           "easier": "Use gentler terrain and smaller movements.",
-          "harder": "Link more turns or increase the challenge progressively.",
-          "level": "Beginner"
+          "harder": "Link more turns with consistent control.",
+          "level": "Beginner",
+          "i18n": {
+            "fr": {
+              "title": "Observer les traces",
+              "instruction": "Pratiquez « observer les traces » sur un terrain adapté et observez le résultat.",
+              "easier": "Choisissez une pente plus douce et des mouvements réduits.",
+              "harder": "Enchaînez davantage de virages avec contrôle."
+            },
+            "de": {
+              "title": "Spuren kontrollieren",
+              "instruction": "Übe „Spuren kontrollieren“ auf geeignetem Gelände und beobachte die Wirkung.",
+              "easier": "Wähle leichteres Gelände und kleinere Bewegungen.",
+              "harder": "Verbinde mehr Schwünge mit guter Kontrolle."
+            }
+          }
         },
         {
           "title": "Railroad tracks",
-          "instruction": "Practise railroad tracks on appropriate terrain; observe the effect on skiing.",
+          "instruction": "Practise railroad tracks on suitable terrain and observe the result.",
           "easier": "Use gentler terrain and smaller movements.",
-          "harder": "Link more turns or increase the challenge progressively.",
-          "level": "Intermediate"
+          "harder": "Link more turns with consistent control.",
+          "level": "Intermediate",
+          "i18n": {
+            "fr": {
+              "title": "Traces parallèles sur les carres",
+              "instruction": "Pratiquez « traces parallèles sur les carres » sur un terrain adapté et observez le résultat.",
+              "easier": "Choisissez une pente plus douce et des mouvements réduits.",
+              "harder": "Enchaînez davantage de virages avec contrôle."
+            },
+            "de": {
+              "title": "Schienenartige Carvingspuren",
+              "instruction": "Übe „Schienenartige Carvingspuren“ auf geeignetem Gelände und beobachte die Wirkung.",
+              "easier": "Wähle leichteres Gelände und kleinere Bewegungen.",
+              "harder": "Verbinde mehr Schwünge mit guter Kontrolle."
+            }
+          }
         },
         {
           "title": "Progressive edge build",
-          "instruction": "Practise progressive edge build on appropriate terrain; observe the effect on skiing.",
+          "instruction": "Practise progressive edge build on suitable terrain and observe the result.",
           "easier": "Use gentler terrain and smaller movements.",
-          "harder": "Link more turns or increase the challenge progressively.",
-          "level": "Intermediate"
+          "harder": "Link more turns with consistent control.",
+          "level": "Intermediate",
+          "i18n": {
+            "fr": {
+              "title": "Augmenter progressivement la prise de carre",
+              "instruction": "Pratiquez « augmenter progressivement la prise de carre » sur un terrain adapté et observez le résultat.",
+              "easier": "Choisissez une pente plus douce et des mouvements réduits.",
+              "harder": "Enchaînez davantage de virages avec contrôle."
+            },
+            "de": {
+              "title": "Kantwinkel zunehmend aufbauen",
+              "instruction": "Übe „Kantwinkel zunehmend aufbauen“ auf geeignetem Gelände und beobachte die Wirkung.",
+              "easier": "Wähle leichteres Gelände und kleinere Bewegungen.",
+              "harder": "Verbinde mehr Schwünge mit guter Kontrolle."
+            }
+          }
         },
         {
           "title": "Linked clean arcs",
-          "instruction": "Practise linked clean arcs on appropriate terrain; observe the effect on skiing.",
+          "instruction": "Practise linked clean arcs on suitable terrain and observe the result.",
           "easier": "Use gentler terrain and smaller movements.",
-          "harder": "Link more turns or increase the challenge progressively.",
-          "level": "Advanced"
+          "harder": "Link more turns with consistent control.",
+          "level": "Advanced",
+          "i18n": {
+            "fr": {
+              "title": "Enchaîner des courbes nettes",
+              "instruction": "Pratiquez « enchaîner des courbes nettes » sur un terrain adapté et observez le résultat.",
+              "easier": "Choisissez une pente plus douce et des mouvements réduits.",
+              "harder": "Enchaînez davantage de virages avec contrôle."
+            },
+            "de": {
+              "title": "Saubere Bögen verbinden",
+              "instruction": "Übe „Saubere Bögen verbinden“ auf geeignetem Gelände und beobachte die Wirkung.",
+              "easier": "Wähle leichteres Gelände und kleinere Bewegungen.",
+              "harder": "Verbinde mehr Schwünge mit guter Kontrolle."
+            }
+          }
         }
       ]
     },
@@ -313,31 +817,87 @@
       "exercises": [
         {
           "title": "Static pole rehearsal",
-          "instruction": "Practise static pole rehearsal on appropriate terrain; observe the effect on skiing.",
+          "instruction": "Practise static pole rehearsal on suitable terrain and observe the result.",
           "easier": "Use gentler terrain and smaller movements.",
-          "harder": "Link more turns or increase the challenge progressively.",
-          "level": "Beginner"
+          "harder": "Link more turns with consistent control.",
+          "level": "Beginner",
+          "i18n": {
+            "fr": {
+              "title": "Répétition à l’arrêt",
+              "instruction": "Pratiquez « répétition à l’arrêt » sur un terrain adapté et observez le résultat.",
+              "easier": "Choisissez une pente plus douce et des mouvements réduits.",
+              "harder": "Enchaînez davantage de virages avec contrôle."
+            },
+            "de": {
+              "title": "Stockbewegung im Stand üben",
+              "instruction": "Übe „Stockbewegung im Stand üben“ auf geeignetem Gelände und beobachte die Wirkung.",
+              "easier": "Wähle leichteres Gelände und kleinere Bewegungen.",
+              "harder": "Verbinde mehr Schwünge mit guter Kontrolle."
+            }
+          }
         },
         {
           "title": "Traverse touches",
-          "instruction": "Practise traverse touches on appropriate terrain; observe the effect on skiing.",
+          "instruction": "Practise traverse touches on suitable terrain and observe the result.",
           "easier": "Use gentler terrain and smaller movements.",
-          "harder": "Link more turns or increase the challenge progressively.",
-          "level": "Intermediate"
+          "harder": "Link more turns with consistent control.",
+          "level": "Intermediate",
+          "i18n": {
+            "fr": {
+              "title": "Touchers de bâton en traversée",
+              "instruction": "Pratiquez « touchers de bâton en traversée » sur un terrain adapté et observez le résultat.",
+              "easier": "Choisissez une pente plus douce et des mouvements réduits.",
+              "harder": "Enchaînez davantage de virages avec contrôle."
+            },
+            "de": {
+              "title": "Stockeinsatz beim Queren",
+              "instruction": "Übe „Stockeinsatz beim Queren“ auf geeignetem Gelände und beobachte die Wirkung.",
+              "easier": "Wähle leichteres Gelände und kleinere Bewegungen.",
+              "harder": "Verbinde mehr Schwünge mit guter Kontrolle."
+            }
+          }
         },
         {
           "title": "Medium-turn timing",
-          "instruction": "Practise medium-turn timing on appropriate terrain; observe the effect on skiing.",
+          "instruction": "Practise medium-turn timing on suitable terrain and observe the result.",
           "easier": "Use gentler terrain and smaller movements.",
-          "harder": "Link more turns or increase the challenge progressively.",
-          "level": "Intermediate"
+          "harder": "Link more turns with consistent control.",
+          "level": "Intermediate",
+          "i18n": {
+            "fr": {
+              "title": "Synchronisation en virages moyens",
+              "instruction": "Pratiquez « synchronisation en virages moyens » sur un terrain adapté et observez le résultat.",
+              "easier": "Choisissez une pente plus douce et des mouvements réduits.",
+              "harder": "Enchaînez davantage de virages avec contrôle."
+            },
+            "de": {
+              "title": "Timing in mittleren Schwüngen",
+              "instruction": "Übe „Timing in mittleren Schwüngen“ auf geeignetem Gelände und beobachte die Wirkung.",
+              "easier": "Wähle leichteres Gelände und kleinere Bewegungen.",
+              "harder": "Verbinde mehr Schwünge mit guter Kontrolle."
+            }
+          }
         },
         {
           "title": "Short-turn rhythm",
-          "instruction": "Practise short-turn rhythm on appropriate terrain; observe the effect on skiing.",
+          "instruction": "Practise short-turn rhythm on suitable terrain and observe the result.",
           "easier": "Use gentler terrain and smaller movements.",
-          "harder": "Link more turns or increase the challenge progressively.",
-          "level": "Advanced"
+          "harder": "Link more turns with consistent control.",
+          "level": "Advanced",
+          "i18n": {
+            "fr": {
+              "title": "Rythme en virages courts",
+              "instruction": "Pratiquez « rythme en virages courts » sur un terrain adapté et observez le résultat.",
+              "easier": "Choisissez une pente plus douce et des mouvements réduits.",
+              "harder": "Enchaînez davantage de virages avec contrôle."
+            },
+            "de": {
+              "title": "Rhythmus in Kurzschwüngen",
+              "instruction": "Übe „Rhythmus in Kurzschwüngen“ auf geeignetem Gelände und beobachte die Wirkung.",
+              "easier": "Wähle leichteres Gelände und kleinere Bewegungen.",
+              "harder": "Verbinde mehr Schwünge mit guter Kontrolle."
+            }
+          }
         }
       ]
     }
